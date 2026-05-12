@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   },
 };
 
+
 const mulish = Mulish({
   variable: "--font-mulish",
   subsets: ["latin"],
