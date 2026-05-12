@@ -47,7 +47,7 @@ export default function LandingPage() {
       <HeroBillboard
       background={{
         variant: "sparkles-gradient"}}
-      title="Turning Childhood Memories into Digital Art"
+      title="Дурсамжаа зураг болго "
       description="Using advanced AI to transform your child's everyday photos into professional, studio-quality portraits and magical character art."
       buttons={[
         {
