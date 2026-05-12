@@ -200,7 +200,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterLogoReveal
-      logoText="SleepyArt"
+      logoText="magical "
       leftLink={{
         text: "Privacy Policy",        href: "#"}}
       rightLink={{
