@@ -93,16 +93,16 @@ export default function LandingPage() {
       features={[
         {
           icon: Camera,
-          title: "AI Portrait Enhancing",          description: "We fix lighting, sharpen details, and create professional studio-grade headshots from simple phone photos."},
+          title: "AI хөрөг зураг сайжруулалт ",          description: "Бид гэрэл засаж, деталь хэсгүүдийг тодруулснаар утасны энгийн зургийг мэргэжлийн студийн зураг шиг болгоно "},
         {
           icon: Sparkles,
-          title: "Fantasy & Theme Styles",          description: "Turn your child into a fairy-tale character, a futuristic explorer, or a Ghibli-inspired anime star."},
+          title: "Уран зөгнөлт болон Сэдэвчилсэн загварууд ",          description: 'Хүүхдээ үлгэрийн баатар, ирээдүйн аялагч эсвэл Гибли (Ghibli) маягийн анимэ од болгон хувиргаарай." '},
         {
           icon: Zap,
-          title: "Fast Digital Delivery",          description: "Get your high-resolution, print-ready digital art delivered directly to your inbox within 24 hours."},
+          title: "Цахим хэлбэрээр хурдан илгээх ",          description: "Хэвлэхэд бэлэн, өндөр нягтаршилтай дижитал бүтээлээ 24 цагийн дотор и-мэйлээрээ хүлээн аваарай "},
       ]}
-      title="What We Offer"
-      description="Transform everyday moments into lasting masterpieces with our specialized AI services."
+      title="Манай үйлчилгээнүүд "
+      description="Манай тусгай AI үйлчилгээний тусламжтайгаар өдөр тутмын мөчүүдээ мөнхийн шилдэг бүтээл болгон хувиргаарай."
     />
   </div>
 
@@ -112,15 +112,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",          title: "Natural Texture",          content: "We carefully preserve the natural look and personality of your child."},
+          id: "1",          title: "Төрөлхийн шинж чанар ",          content: "We carefully preserve the natural look and personality of your child."},
         {
-          id: "2",          title: "Color Calibration",          content: "Our AI enhances vibrant, professional color grading automatically."},
+          id: "2",          title: "Өнгө тохируулга ",          content: "Our AI enhances vibrant, professional color grading automatically."},
         {
-          id: "3",          title: "Background Art",          content: "Intricate artistic backgrounds are added to create a cohesive scene."},
+          id: "3",          title: "Дэвсгэр зураг ",          content: "Intricate artistic backgrounds are added to create a cohesive scene."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/portrait-woman-with-superhero-suit-winter-background_23-2150944642.jpg"
       mediaAnimation="blur-reveal"
-      title="See The Magic"
+      title="Хэрхэн өөрчлөгдөхийг нь хараарай"
       description="Witness the transformation from everyday snapshots to stunning works of art."
       faqsAnimation="slide-up"
     />
@@ -137,13 +137,13 @@ export default function LandingPage() {
           title: "байршуулах ",          description: "Хүүхдийнхээ дуртай зургаа бидэнд илгээгээрэй (энгийн утасны сельфи ч ажилладаг!). "},
         {
           icon: Sparkles,
-          title: "AI Transformation",          description: "Our specialized AI models process the image, enhancing quality and applying your chosen style."},
+          title: "Хиймэл оюун ухаанд суурилсан өөрчлөлт ",          description: "Манай AI загварууд зургийг боловсруулж, чанарыг нь сайжруулан, таны сонгосон загварт оруулна "},
         {
           icon: Download,
-          title: "Download",          description: "Receive your high-definition masterpiece, perfect for social media or printing on canvas."},
+          title: "Татаж авах ",          description: "Сошиал медиад тавих эсвэл жаазлан хэвлэхэд нэн тохиромжтой, өндөр чанартай бүтээлээ хүлээн аваарай."},
       ]}
       title="Simple 1-2-3 Step"
-      description="It's never been easier to turn memories into magic."
+      description="Дурсамжаа гайхамшиг болгон хувиргах нь хэзээ ч ийм амархан байгаагүй."
     />
   </div>
 
@@ -152,7 +152,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       heading={[
         {
-          type: "text",          content: "Meet SleepyArt"},
+          type: "text",          content: "Meet Magicalworld"},
       ]}
     />
   </div>
@@ -193,8 +193,8 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "plain"}}
-      title="Ready to Transform Your Photos?"
-      description="Upload your child's favorite photo and start your artistic journey today."
+      title="Зургуудаа өөрчлөхөд бэлэн үү? "
+      description="Хүүхдийнхээ хамгийн дуртай зургийг оруулж, урлагийн аяллаа өнөөдөр эхлүүлээрэй."
     />
   </div>
 
