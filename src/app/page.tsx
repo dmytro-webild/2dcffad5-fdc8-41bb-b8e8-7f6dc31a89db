@@ -182,7 +182,7 @@ export default function LandingPage() {
             "5 Unique Themes",            "Priority Support",            "Social Media Kit"],
         },
       ]}
-      title="Pricing Packages"
+      title="Үнэ "
       description="Affordable, high-end digital art that lasts a lifetime."
     />
   </div>
